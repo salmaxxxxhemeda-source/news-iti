@@ -1,0 +1,179 @@
+/* import fonts----------------------- */
+@font-face {
+    font-family: 'Lemonada-Bold';
+    src: url("/fonts/static/Lemonada-Bold.ttf");
+}
+
+@font-face {
+    font-family: 'Lateef-regular';
+    src: url("/fonts/lateef/Lateef/Lateef-Regular.ttf");
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* -----------------container----------------- */
+#con {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(212, 213, 235);
+}
+
+#hd {
+    width: 100%;
+    height: 10vh;
+    background-color: #02366e;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#hd__logo {
+    background-image: url("/Techifly_logo_org-removebg-preview.png");
+    background-size: 70px;
+    background-position: center;
+    /* background-position: center; */
+    background-repeat: no-repeat;
+    flex: 4;
+    height: 100%;
+}
+
+#hd__nav {
+    flex: 8;
+}
+
+#hd__nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#hd__nav ul li {
+    flex: 1;
+    text-align: center;
+    font-family: 'Lateef-regular';
+    font-size: 1.5rem;
+    padding: 1vh 2vw;
+}
+
+#hd__nav ul li a {
+    color: #FFF;
+    text-decoration: none;
+}
+/* -----------------main----------------- */
+#mn {
+    width: 100%;
+    height: auto;
+    min-height: 80vh;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1vh;
+    padding: 1vh;
+
+}
+
+
+
+
+.art__card {
+    display: flex;
+    flex-direction: column;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: calc((100% - 40px)/4);
+    /* min-width: 20%;
+    max-width: 20%; */
+    height: calc((100% - 40px)/5);
+    background-color: rgb(93, 82, 115);
+    border-radius: 15px;
+ box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+   
+    overflow-x: auto;
+}
+
+.img__cont {
+
+
+    background-color: rgb(77, 42, 95);
+    height: 30vh;
+}
+
+.text__cont {
+    height: 25vh;
+    padding: 1vh 2vh;
+    background-color: rgb(32, 32, 31);
+    color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+
+}
+
+.auth__cont {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.art__title {
+    flex: 1;
+    text-align: right;
+    font-family: 'Lemonada-Bold';
+    font-size: 0.8rem;
+    border-bottom: 1px solid rgb(255, 255, 255);
+    padding-bottom: 1vh;
+}
+.art__desc {
+    flex: 3;
+    text-align: right;
+    font-family: 'Lateef-regular';
+    font-size: 1.2rem;
+    padding: 1px;
+}
+.art__btn {
+    font-size: 0.8rem;
+    border-radius: 10px;
+    padding: 0.5vh 1.5vw;
+    background-color: rgb(92, 87, 87);
+}
+
+.art__btn:hover {
+    background-color: rgb(128, 113, 113);
+}
+
+.art__btn a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+.btns__cont {
+    flex: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.category {
+    font-size: 0.8rem;
+    border-radius: 10px;
+    padding: 0.5vh 1.5vw;
+    background-color: rgb(32, 32, 31);
+    border: 1px solid rgb(255, 255, 255);
+}
+
+
+/* -----------------footer----------------- */
+#ft {
+    width: 100%;
+    height: 10vh;
+        background-color: #02366e;
+}   
+#ft__text{
+    flex: 1;
+    text-align: center;
+    font-family: 'Lateef-regular';
+    font-size: 1.2rem;
+    padding: 1vh 2vw;
+    color: aliceblue;
+}
